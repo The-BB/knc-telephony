@@ -1,22 +1,12 @@
-commit 9bcb6d71db03377ff49ccb099be763add9a5b059 (HEAD -> master, origin/master, origin/HEAD)
-Author: Roman Azarenko <roman.azarenko+gh@genexis.eu>
-Date:   Wed May 27 13:45:44 2026 +0200
+commit 06feffc2c154993f555b43756ef7db6dd7e58225 (HEAD -> master, origin/master, origin/HEAD)
+Author: Daniel Danzberger <dd@embedd.com>
+Date:   Tue Oct 27 17:22:43 2026 +0100
 
-    pjproject: update CPE ID
+    baresip-apps: update to release 4.9.0
     
-    In the official CPE dictionary [1], `cpe:/a:pjsip:pjsip` is marked "deprecated"
-    for most of the recorded versions. The value of `deprecatedBy` points at
-    respective versions under `cpe:/a:teluu:pjsip`.
+    Update baresip-apps to 4.9.0.
+    Various fixes and improvements. See CHANGELOG.md for a full list.
     
-    The deprecation marking is pretty recent (2026-05-06). There are CVEs from 2026
-    that reference both the deprecated [2] and the new [3] CPE IDs. It then depends
-    on each particular analysis tool whether it consults the CPE database for
-    deprecations.
-    
-    Update the CPE ID to the non-deprecated value of `cpe:/a:teluu:pjsip`.
-    
-    [1]: https://nvd.nist.gov/products/cpe
-    [2]: https://www.cvedetails.com/vulnerability-list/vendor_id-21360/product_id-65638/Pjsip-Pjsip.html
-    [3]: https://www.cvedetails.com/vulnerability-list/vendor_id-17771/product_id-44396/Teluu-Pjsip.html
-    
-    Signed-off-by: Roman Azarenko <roman.azarenko+gh@genexis.eu>
+    Signed-off-by: Daniel Danzberger <dd@embedd.com>
+    [ split commit ]
+    Signed-off-by: Christian Marangi <ansuelsmth@gmail.com>
